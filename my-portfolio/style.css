@@ -1,112 +1,138 @@
- * {
- box-sizing: border-box
- }
-
-body{
-    font-family: Arial, sans-serif;
+body {
+    font-family: "Poppins", sans-serif;
     background-color: rgb(225, 225, 236);
     color: rgb(17, 17, 17);
     text-align: center;
     margin: 0;
-
 }
 
+.profile-image {
+    border-radius: 20%;
+    border: 20px solid rgb(251, 248, 248);
+    display: inline-block;
+    object-fit: fill;
+}
 
-.header{
+.header {
     background-color: rgb(246, 243, 243);
     color: rgb(9, 9, 9);
     text-align: center;
-    PADDING: 30PX 20PX;
-
-   
 }
 
-
-.profile-image{
-    width: 200px;
-    height: 200px;
-    border-radius: 100%;
-    border: 12px solid white;
-    display: ;
-    object-fit: cover;
-    margin: 20px auto;
-}
-main section{
-    padding: 20px;
-    margin: 20px;
-    max-width: 800px;
-    border-radius: 10px;
-
-}
-
-
-
-
-.header p{
+.header p {
     color: rgb(11, 11, 11);
     text-align: center;
+    padding: 20px;
 }
 
-.skills{
+.skills {
     background-color: rgb(246, 243, 243);
     color: rgb(9, 9, 9);
     text-align: center;
-   
 }
 
-.skills h2{
+.skills h2 {
     font-size: 3em;
-    margin: 0.5em 0;
-    
 }
 
-
-.skills p{
+.skills p {
     color: rgb(9, 8, 8);
     text-align: center;
 }
 
 
-.about{
+.about {
     background-color: rgb(246, 243, 243);
     color: rgb(9, 9, 9);
     text-align: center;
-   
 }
 
-.about h2{
+.about h2 {
     font-size: 3em;
-    margin: 0.5em 0;
-    
 }
 
-
-.about p{
+.about p {
     color: rgb(9, 8, 8);
     text-align: center;
 }
 
-.footer{
+.footer {
     background-color: rgb(246, 243, 243);
     color: rgb(9, 9, 9);
     text-align: center;
-   
 }
 
-.footer h2{
+.footer h2 {
     font-size: 3em;
-    margin: 0.5em 0;
-    
 }
 
-
-.contact h2{
+.contact h2 {
     font-size: 3em;
-    margin: 0.5em 0;
 }
 
-.header .tagline{
+.header .tagline {
     font-size: 1.5em;
-    color:rgb(22, 21, 21);
+    color: rgb(22, 21, 21);
     font-style: italic;
+}
+
+.cardsmain {
+
+    flex-direction: row-reverse;
+}
+
+.stylebutton button {
+    border-radius: 100px;
+}
+
+.btn:hover {
+    background-color: #c1121f;
+    transition: background-color 2.3s;
+    transform: translateY(-5px);
+    cursor: text;
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+    max-width: 450px;
+    margin: 20px auto 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #1f3a5f;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
     }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    main section {
+        margin: 15px 10px;
+        padding: 18px;
+    }
+}
