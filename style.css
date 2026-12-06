@@ -1,0 +1,418 @@
+
+/* Basic Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    color: #1e1b4b;
+    font-size: 18px;
+    line-height: 1.7;
+    border: 3px solid black;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation Section */
+
+nav {
+    background-color: rgb(29, 155, 197);
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid black;
+}
+
+nav h1 {
+    font-size: 32px;
+}
+
+nav div {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: white;
+    color: darkblue;
+    padding: 12px 22px;
+    border: 1px solid darkblue;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+/* Profile Section */
+
+header {
+    display: flex;
+    position :relative;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 8%;
+    text-align: centre;
+}
+
+header img {
+   
+    width: 350px ;
+    height: 350px;
+    border-radius: 20%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.profile-text {
+    
+    justify-content:centre;
+    max-width: 650px;
+    min-width: 0;
+}
+
+.profile-text h1 {
+    font-size: 38px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.profile-text h3 {
+    font-size: 23px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.profile-text p {
+    font-size: 21px;
+    color: black;
+    margin-bottom: 25px;
+}
+
+/* Contact Me Button */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: darkblue;
+    color: white;
+    border-radius: 8px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: rgb(90, 13, 232);
+    color: white;
+}
+
+/* Common Section Styling */
+
+section {
+    width: 100%;
+    padding: 45px 6%;
+    text-align: center;
+    border-top: 1px solid #8ab8cc;
+}
+
+section h2 {
+    font-size: 34px;
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: darkblue;
+    margin: 8px auto;
+}
+
+section p {
+    font-size: 21px;
+    color: black;
+}
+
+/* About Section */
+
+#about p {
+    max-width: 1000px;
+    margin: 10px auto;
+}
+
+/* Skills Section */
+
+#skills p {
+    display: inline-block;
+    background-color: #ede9fe;
+    color: #5b21b6;
+    padding: 15px 22px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#skills p:hover {
+    background-color: #6d28d9;
+    color: white;
+}
+
+/* Projects Section */
+
+.project-container {
+    display: flex;
+    gap: 25px;
+    margin: 30px auto 0;
+    max-width: 1400px;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 12px #9ebdcc;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #6d28d9;
+}
+
+.project-card h3 {
+    color: #6d28d9;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 18px;
+    color: black;
+    margin-bottom: 18px;
+}
+
+.project-card span {
+    display: block;
+    background-color: #ede9fe;
+    color: #5b21b6;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Contact Section */
+
+.contact-container {
+    display: flex;
+    gap: 30px;
+    margin: 30px auto 0;
+    max-width: 1200px;
+    text-align: left;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    min-width: 0;
+    background-color: rgb(84, 149, 189);
+    padding: 30px;
+    border: 2px solid #8a73e8;
+    border-radius: 12px;
+}
+
+/* Contact Information */
+
+.contact-info h3 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: black;
+    overflow-wrap: anywhere;
+}
+
+/* Contact Form */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c4b5fd;
+    border-radius: 6px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 16px;
+    color: black;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid darkblue;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Send Message Button */
+
+.contact-form button {
+    padding: 12px 30px;
+    margin: 15px auto 0;
+    background-color: rgb(8, 12, 11);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: darkblue;
+}
+
+/* Declaration Section */
+
+#declaration p {
+    max-width: 1000px;
+    margin: 10px auto;
+    font-size: 21px;
+    color: black;
+}
+
+/* Footer Section */
+
+footer {
+    background-color: #1e1b4b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+/* Mobile and Tablet Responsive */
+
+@media (max-width: 900px) {
+
+    html {
+        scroll-padding-top: 180px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav h1 {
+        font-size: 26px;
+    }
+
+    nav div {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 40px 20px;
+    }
+
+    header img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .profile-text h1 {
+        font-size: 30px;
+    }
+
+    .profile-text h3 {
+        font-size: 19px;
+    }
+
+    .profile-text p {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 35px 20px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    section p,
+    #declaration p {
+        font-size: 18px;
+    }
+
+    .project-container,
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px;
+    }
+}
